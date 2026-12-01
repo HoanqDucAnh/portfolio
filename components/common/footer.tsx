@@ -153,7 +153,7 @@ const Footer = () => {
 					Book a coffee chat ↗
 				</a>
 				<a
-					href="https://github.com/MarkPhamm/resume"
+					href="https://github.com/MarkPhamm/resume/blob/main/Minh_Pham_Resume.pdf"
 					target="_blank"
 					rel="noreferrer"
 					className={FOOTER_LINK}

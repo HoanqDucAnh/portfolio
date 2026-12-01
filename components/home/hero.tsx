@@ -300,7 +300,7 @@ const HeroSection = React.memo(() => {
 			<div className="flex flex-wrap gap-4 seq mt-6">
 				<a
 					ref={resumeCtaRef}
-					href="https://github.com/MarkPhamm/resume"
+					href="https://github.com/MarkPhamm/resume/blob/main/Minh_Pham_Resume.pdf"
 					target="_blank"
 					rel="noreferrer"
 					onClick={() => { trackEvent("resume_download"); upgradeSession("resume_download"); }}
