@@ -300,8 +300,9 @@ const HeroSection = React.memo(() => {
 			<div className="flex flex-wrap gap-4 seq mt-6">
 				<a
 					ref={resumeCtaRef}
-					href="/minh_pham_resume.pdf"
-					download
+					href="https://github.com/MarkPhamm/resume"
+					target="_blank"
+					rel="noreferrer"
 					onClick={() => { trackEvent("resume_download"); upgradeSession("resume_download"); }}
 					className="inline-flex items-center gap-3 px-5 py-3 bg-[#9146FF] hover:bg-[#7B3FD9] text-white text-base font-medium rounded-full transition-all duration-[10ms] hover:shadow-lg hover:shadow-[#9146FF]/25 hover:-translate-y-0.5"
 				>
@@ -310,7 +311,7 @@ const HeroSection = React.memo(() => {
 						<polyline points="7 10 12 15 17 10" />
 						<line x1="12" y1="15" x2="12" y2="3" />
 					</svg>
-					<span>Download Resume</span>
+					<span>View Resume</span>
 				</a>
 				<a
 					ref={coffeeCtaRef}

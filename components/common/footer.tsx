@@ -153,12 +153,13 @@ const Footer = () => {
 					Book a coffee chat ↗
 				</a>
 				<a
-					href="/minh_pham_resume.pdf"
-					download
+					href="https://github.com/MarkPhamm/resume"
+					target="_blank"
+					rel="noreferrer"
 					className={FOOTER_LINK}
 					onClick={() => { trackEvent("resume_download"); upgradeSession("resume_download"); }}
 				>
-					Download resume ↓
+					View resume ↗
 				</a>
 			</div>
 			{renderSocialIcons()}
